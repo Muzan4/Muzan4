@@ -40,10 +40,6 @@
 
 I'm **Aabid**, a Computer Science student and developer based in Mumbai. I build full-stack web applications, work on browser-based games, and enjoy turning ideas into clean, working software.
 
-- Building full-stack web apps, real-time backends, and interactive games
-- Exploring canvas rendering, system design, and graph algorithms
-- Open to software engineering internships, roles, and web or game dev collaborations
-
 <br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
@@ -239,19 +235,6 @@ This client-side platform translates real-world financial decision matrices into
     </tr>
   </tbody>
 </table>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
-
-<!-- CONTRIBUTION GRAPH -->
-<div align="center">
-
-## Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Muzan4&bg_color=0d1117&color=c4b5fd&line=a855f7&point=ffffff&area=true&area_color=2d1b69&hide_border=true&custom_title=Contribution%20Timeline" alt="Contribution Graph" width="95%" />
-
-</div>
 
 <br/>
 
