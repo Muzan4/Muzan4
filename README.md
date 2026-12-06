@@ -71,14 +71,10 @@ I'm **Aabid**, a Computer Science student and developer based in Mumbai. I build
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
-<!-- WEB & GAME DEVELOPMENT FOCUS -->
-## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="30" alt="gamedev" /> Web & Game Development Focus
+<!-- CURRENT PROJECT -->
+## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="30" alt="current-project" /> Current Project
 
-| Domain | Proficiency | Details |
-| :--- | :--- | :--- |
-| **Full-Stack Web Development** | Advanced | End-to-end web applications, REST APIs, real-time data sync, cloud-connected backends. |
-| **Game Development** | Intermediate | Canvas-based engines, multi-threaded game logic, low-latency rendering, interactive simulations. |
-| **UI / UX Engineering** | Intermediate | Responsive layouts, component-driven design, performance-optimized frontend interfaces. |
+* **Yutori Kaizen**
 
 <br/>
 
