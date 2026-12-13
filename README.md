@@ -196,7 +196,7 @@ This client-side platform translates real-world financial decision matrices into
 <br/>
 
 
-<!-- ACHIEVEMENTS -->
+
 ## Achievements
 
 <table width="100%">
@@ -245,21 +245,10 @@ This client-side platform translates real-world financial decision matrices into
 <br/>
 
 
-<!-- CURRENT FOCUS -->
-## Current Focus
-
-* **Learning**: Advanced Distributed Architectures, Deep Statistical Reinforcement Learning Pipelines
-* **Building**: Multi-threaded Chess Systems with Low-Latency Canvas Engines, Asynchronous Web Framework Core Interfaces
-* **Exploring**: Highly Optimized Graph Theoretical Spatial Calculations
-* **Open To**: Cross-Platform Application Framework Engineering Teams
-
-<br/>
 
 
 <!-- CONNECT -->
 <div align="center">
-
-## Let's Connect
 
 <a href="mailto:aabidzaidi@gmail.com"><img src="https://img.shields.io/badge/Email-aabidzaidi%40gmail.com-1a1a2e?style=for-the-badge&logo=gmail&logoColor=a855f7" alt="Email" /></a>
 <a href="https://github.com/Muzan4"><img src="https://img.shields.io/badge/GitHub-Muzan4-1a1a2e?style=for-the-badge&logo=github&logoColor=a855f7" alt="GitHub" /></a>
