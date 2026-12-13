@@ -32,7 +32,6 @@
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
 <!-- ABOUT ME -->
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" alt="about" /> About Me
@@ -41,7 +40,7 @@ I'm **Aabid**, a Computer Science student and developer based in Mumbai. I build
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
+
 
 <!-- TECH STACK -->
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="30" alt="tech" /> Tech Stack
@@ -68,7 +67,6 @@ I'm **Aabid**, a Computer Science student and developer based in Mumbai. I build
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
 <!-- CURRENT PROJECT -->
 ## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="30" alt="current-project" /> Current Project
@@ -77,7 +75,6 @@ I'm **Aabid**, a Computer Science student and developer based in Mumbai. I build
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
 <!-- FEATURED PROJECTS -->
 ## <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="30" alt="projects" /> Featured Projects
@@ -182,7 +179,6 @@ This client-side platform translates real-world financial decision matrices into
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
 <!-- EXPERIENCE -->
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30" alt="experience" /> Experience
@@ -199,7 +195,6 @@ This client-side platform translates real-world financial decision matrices into
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
 <!-- ACHIEVEMENTS -->
 ## Achievements
@@ -233,7 +228,6 @@ This client-side platform translates real-world financial decision matrices into
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
 <!-- CONTRIBUTION SNAKE -->
 <div align="center">
@@ -250,7 +244,6 @@ This client-side platform translates real-world financial decision matrices into
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
 <!-- CURRENT FOCUS -->
 ## Current Focus
@@ -262,7 +255,6 @@ This client-side platform translates real-world financial decision matrices into
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" width="100%" />
 
 <!-- CONNECT -->
 <div align="center">
